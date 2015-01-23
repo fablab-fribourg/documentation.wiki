@@ -11,7 +11,7 @@
 
 ## Découpeuse laser
 
-* Trotec Speedy 300
+* [Trotec Speedy 300](https://github.com/fablab-fribourg/documentation/wiki/Trotec-Speedy-300)
 
 ## CNC
 
